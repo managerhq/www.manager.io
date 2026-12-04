@@ -1,0 +1,35 @@
+{#- Cookie notice for visitors in Europe: analytics.njk decides when it shows and what each button does.
+    The footer's "Cookie settings" link (data-cookie-settings) opens it again. #}
+<div id="cookie-notice" role="region" aria-label="Cookie notice" dir="ltr" hidden class="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-4xl rounded-2xl border border-gray-200 bg-white p-4 text-sm text-gray-600 shadow-xl sm:p-5 sm:text-base dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 [&:not([hidden])]:flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5">
+    <div class="hidden sm:flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-indigo-50 text-indigo-600 dark:bg-slate-700 dark:text-indigo-300" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9 3 3 0 0 1-3.5-3A3 3 0 0 1 14 5.5 3 3 0 0 1 12 3z"></path><circle cx="8.5" cy="11" r="1"></circle><circle cx="12" cy="16" r="1"></circle><circle cx="15.5" cy="12.5" r="1"></circle><circle cx="8" cy="15.5" r="0.6"></circle></svg></div>
+    <div class="min-w-0 flex-auto">
+        <p class="font-semibold text-gray-900 dark:text-white">Can we use analytics cookies?</p>
+        <p class="mt-0.5">With your OK, Google Analytics counts visits and shows us which pages help, so we can improve this site. We don’t use advertising cookies. <a href="/privacy-policy/" class="font-semibold text-gray-900 underline underline-offset-4 dark:text-white">Privacy policy</a></p>
+    </div>
+    <div class="flex flex-none gap-3">
+        <button type="button" data-consent="denied" class="flex-1 rounded-md bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:flex-none">Decline</button>
+        <button type="button" data-consent="granted" class="flex-1 rounded-md bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:flex-none">Accept</button>
+    </div>
+</div>
+<script>
+    (function () {
+        var notice = document.getElementById("cookie-notice");
+        var consent = window.cookieNotice;
+        if (!notice || !consent) return;
+        notice.addEventListener("click", function (event) {
+            var button = event.target.closest("[data-consent]");
+            if (!button) return;
+            consent.choose(button.getAttribute("data-consent") === "granted");
+            notice.hidden = true;
+        });
+        document.querySelectorAll("[data-cookie-settings]").forEach(function (link) {
+            if (consent.european) link.hidden = false;
+            link.addEventListener("click", function (event) {
+                event.preventDefault();
+                notice.hidden = false;
+                notice.querySelector("button").focus();
+            });
+        });
+        if (consent.show) notice.hidden = false;
+    })();
+</script>

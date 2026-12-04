@@ -4,7 +4,7 @@
     { label: "Guides", url: "/guides/" },
     { label: "Accountants", url: "/accountants/" }
 ] %}
-<div id="header" class="sticky top-0 z-50 bg-white dark:bg-slate-900/95 dark:backdrop-blur dark:[@supports(backdrop-filter:blur(0))]:bg-slate-900/75 shadow-md dark:shadow-none">
+<div id="header" data-track-location="header" class="sticky top-0 z-50 bg-white dark:bg-slate-900/95 dark:backdrop-blur dark:[@supports(backdrop-filter:blur(0))]:bg-slate-900/75 shadow-md dark:shadow-none">
     <div class="px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between py-4">
             <!-- Logo and brand -->
@@ -55,7 +55,7 @@
     </div>
 
     <!-- Mobile menu -->
-    <div class="hidden lg:hidden" id="mobile-menu">
+    <div class="hidden lg:hidden" id="mobile-menu" data-track-location="mobile_menu">
         <div class="px-4 pt-2 pb-4 space-y-1 border-t border-gray-200">
             {% for item in navigation %}
             <a href="{{ item.url }}" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md">{{ item.label }}</a>

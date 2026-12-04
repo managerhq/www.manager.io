@@ -55,8 +55,8 @@ features:
     title: Cross-platform
     description: It is available for download on Windows, Mac OS X and Linux. The database format is universal across all operating systems which means an accounting file created on Windows can be easily transferred to Mac OS X or Linux if the need arises.
 ---
-{% macro actionButtons() %}
-<div class="mt-10 flex flex-wrap items-center justify-center gap-y-2 gap-x-4">
+{% macro actionButtons(where) %}
+<div data-track-location="{{ where }}" class="mt-10 flex flex-wrap items-center justify-center gap-y-2 gap-x-4">
     <a href="/download/" class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-base font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 flex gap-2 items-center hover:text-white">
         Free Download
         <i class="fa fa-download"></i>
@@ -80,7 +80,7 @@ features:
 
             {% include "banner.njk" %}
 
-            {{ actionButtons() }}
+            {{ actionButtons("homepage_top") }}
 
             <div class="flex justify-center mt-6 text-sm gap-2">
                 <div class="flex gap-0.5">
@@ -194,7 +194,7 @@ features:
         <hr class="mt-8">
 
         <div class="mx-auto max-w-4xl text-center">
-            {{ actionButtons() }}
+            {{ actionButtons("homepage_bottom") }}
         </div>
     </div>
 </div>
