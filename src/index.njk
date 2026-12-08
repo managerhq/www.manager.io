@@ -3,198 +3,196 @@ layout: layout.njk
 breadcrumb: false
 metaTitle: Free Accounting Software for Windows, Mac and Linux | Manager.io
 description: Manager.io is free accounting software for Windows, Mac and Linux. Full-featured, works offline, with no time limits, no usage limits and no ads.
-demoTabs:
-  - { icon: fa-coins, label: Bank and Cash Accounts, count: 5 }
-  - { icon: fa-plus-square, label: Receipts, count: 458 }
-  - { icon: fa-minus-square, label: Payments, count: 954 }
-  - { icon: fa-users-class, label: Customers, count: 188 }
-  - { icon: fa-file-invoice, label: Sales Invoices, count: 505 }
-  - { icon: fa-city, label: Suppliers, count: 18 }
-  - { icon: fa-file-invoice, label: Purchase Invoices, count: 256 }
-  - { icon: fa-inventory, label: Inventory Items, count: 25 }
-  - { icon: fa-id-card, label: Employees, count: 3 }
-  - { icon: fa-money-check-edit, label: Payslips, count: 89 }
-  - { icon: fa-car-building, label: Fixed Assets, count: 12 }
-  - { icon: fa-balance-scale, label: Journal Entries, count: 89 }
-demoStatements:
-  - title: Balance Sheet
-    groups:
-      - title: Assets
-        rows:
-          - { label: Accounts receivable, value: 35565 }
-          - { label: Cash and cash equivalents, value: 14565 }
-          - { label: Inventory on hand, value: 5675 }
-          - { label: "Fixed assets, at cost", value: 4456 }
-      - title: Liabilities
-        rows:
-          - { label: Accounts payable, value: 24565 }
-          - { label: Tax payable, value: 3565 }
-  - title: Profit and Loss Statement
-    groups:
-      - title: Income
-        rows:
-          - { label: Sales, value: 20565 }
-          - { label: Interest received, value: 565 }
-      - title: Expenses
-        rows:
-          - { label: Accounting fees, value: 5656 }
-          - { label: Advertising and promotion, value: 8945 }
-          - { label: Computer equipment, value: 3254 }
-          - { label: Repairs and maintenance, value: 5658 }
-features:
-  - icon: fa-check-circle
-    title: Full-Featured Accounting
-    description: This is the most comprehensive free accounting software. It has all the features you'd expect from an accounting package and we are working on adding even more.
-  - icon: fa-gift
-    title: Free Forever
-    description: You can use the program for as long as you like, use all the features and enter as much data as required. There are no time limits, no usage limits, no ads.
-  - icon: fa-plug
-    title: Work Offline
-    description: All of your work can be done offline on your desktop or laptop meaning you don't lose access to your data or program if your Internet stops working or is not available.
-  - icon: fa-dove
-    title: Cross-platform
-    description: It is available for download on Windows, Mac OS X and Linux. The database format is universal across all operating systems which means an accounting file created on Windows can be easily transferred to Mac OS X or Linux if the need arises.
+stylesheet: /home.css
 ---
-{% macro actionButtons(where) %}
-<div data-track-location="{{ where }}" class="mt-10 flex flex-wrap items-center justify-center gap-y-2 gap-x-4">
-    <a href="/download/" class="rounded-md bg-indigo-600 px-3.5 py-2.5 text-base font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 flex gap-2 items-center hover:text-white">
-        Free Download
-        <i class="fa fa-download"></i>
-    </a>
-    <a href="{{ site.cloud }}" class="rounded-md bg-white px-3.5 py-2.5 text-base font-semibold text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 hover:bg-gray-50 flex gap-2 items-center">
-        Compare with Cloud Edition
-        <i class="fa fa-cloud"></i>
-    </a>
+{#- Home page. Styles: public/home.css (this page only). Pause buttons: public/js/home.js.
+    Every Cloud link sits in a section with data-track-location, which analytics.njk sends with the click. #}
+<div class="pg mc-base v7 u7-page io-site" data-theme="light">
+<main id="main">
+<!-- Hero -->
+<section class="v7-hero io-hero9" aria-labelledby="hero-title" data-track-location="homepage_top">
+<div class="wrap">
+{# Country-specific message, if there is one for the visitor (src/_data/banners.json). #}
+<div class="io-banner">{% include "banner.njk" %}</div>
+<div class="v7-hero-top">
+<div class="io-hero-l">
+<span class="v7-badge"><b>Desktop + Cloud</b>Your computer or browser</span>
+<h1 id="hero-title" class="v7-h1">Accounting software, <em>full-featured.</em></h1>
+<p class="v7-lead">Invoices, bank and cash accounts, inventory, payslips and reports with every feature included. <strong>Start on your computer, then bring your team in with Manager Cloud.</strong></p>
+<div class="v7-ctas"><a class="mc-btn mc-btn-primary mc-btn-lg" href="/download/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Free download</a><a class="mc-btn mc-btn-secondary mc-btn-lg" href="#cloud">Need it for a team?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div class="v7-trust">
+<div class="v7-trust-item"><span class="v7-os" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1 0 8.5z"></path></svg></span><span><strong>Grows into Cloud</strong>Bring your books to your team</span></div>
+<div class="v7-trust-item"><span class="v7-os io-star1" role="img" aria-label="Rated 4.8 out of 5"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ioStar48" x1="0" x2="1" y1="0" y2="0"><stop offset="0.84" stop-color="#FACC15"></stop><stop offset="0.84" stop-color="#D1D5DB"></stop></linearGradient></defs><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="url(#ioStar48)"></path></svg></span><span><strong>4.8 out of 5</strong><a href="https://www.capterra.com/p/122579/Manager/">on Capterra</a></span></div>
+<div class="v7-trust-item"><span class="v7-os" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></span><span><strong>Windows, Mac, Linux</strong>Same file on all three</span></div>
 </div>
-{% endmacro %}
-
-<div class="mx-auto flex w-full max-w-[88rem] flex-auto justify-center sm:px-2 lg:px-8 xl:px-12">
-    <div class="min-w-0 max-w-2xl flex-auto px-4 py-16 lg:max-w-none lg:pl-8 lg:pr-0 xl:px-16">
-        <div class="mx-auto max-w-5xl text-center">
-            <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
-                Free Accounting Software
-            </h1>
-            <div class="my-6 text-lg leading-8 text-gray-600">
-                Manager.io is free accounting software for Windows, Mac and Linux
-            </div>
-
-            {% include "banner.njk" %}
-
-            {{ actionButtons("homepage_top") }}
-
-            <div class="flex justify-center mt-6 text-sm gap-2">
-                <div class="flex gap-0.5">
-                    {% for star in range(5) %}<i class="fas fa-star fa-fw text-yellow-400 text-lg"></i>{% endfor %}
-                </div>
-                <span class="text-gray-600">—</span>
-                <a href="https://www.capterra.com/p/122579/Manager/" target="_blank" class="text-gray-600 hover:text-gray-800">
-                    Rated 4.8 out of 5 stars on Capterra.com
-                </a>
-            </div>
-        </div>
-
-        <!-- Mock-up of the application -->
-        <div class="border rounded p-0.5 pointer-events-none text-sm block mt-12 h-[36rem] overflow-hidden">
-            <div class="bg-neutral-200 text-neutral-900 p-8 dark:text-slate-200 dark:bg-slate-800">
-                <div class="bg-neutral-100 border border-neutral-300 dark:bg-slate-700 dark:border-slate-600">
-                    <div class="flex items-center justify-between space-x-4 rtl:space-x-reverse border-t border-l border-white px-6 py-4 dark:border-0">
-                        <div class="flex items-center space-x-4 rtl:space-x-reverse text-lg">
-                            <i class="fas fa-xmark text-neutral-300 hover:text-neutral-400 dark:text-slate-300 dark:hover:text-slate-200"></i>
-                            <div class="text-neutral-600 text-shadow font-bold dark:text-shadow-none dark:text-slate-300 whitespace-nowrap">
-                                Demo Company
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="flex flex-row">
-                    <div class="flex flex-col">
-                        <!-- Summary tab (active) -->
-                        <div class="group flex justify-between font-semibold px-4 py-2 space-x-4 rtl:space-x-reverse border-r border-l border-b border-neutral-300 dark:border-slate-600 dark:border-t-0 bg-white border-r-white border-b-neutral-300 dark:bg-slate-900 dark:border-r-gray-900 rtl:border-l-white rtl:border-r-neutral-300">
-                            <div class="inline-flex space-x-2 rtl:space-x-reverse items-center whitespace-nowrap">
-                                <i class="text-neutral-400 dark:text-slate-400 fas fa-fw fa-presentation"></i>
-                                <div class="text-[#428bca] hidden sm:inline-block">
-                                    Summary
-                                </div>
-                            </div>
-                        </div>
-
-                        {% for tab in demoTabs %}
-                        <div class="group flex justify-between font-semibold px-4 py-2 space-x-4 rtl:space-x-reverse hover:no-underline border-r border-l border-b border-neutral-300 box-shadow-inset dark:border-slate-600 dark:border-t-0 bg-neutral-50 dark:bg-slate-700">
-                            <div class="inline-flex space-x-2 rtl:space-x-reverse items-center whitespace-nowrap">
-                                <i class="text-neutral-400 dark:text-slate-400 fas fa-fw {{ tab.icon }}"></i>
-                                <div class="text-[#428bca] hidden sm:inline-block">
-                                    {{ tab.label }}
-                                </div>
-                            </div>
-                            <div class="hidden sm:inline-block flex items-center space-x-2 rtl:space-x-reverse">
-                                <span class="whitespace-nowrap border font-normal tabular-nums py-0.5 px-2 bg-white rounded-lg dark:border-0 dark:bg-slate-800 dark:text-slate-200 text-neutral-500 border-neutral-300 text-xs">
-                                    {{ tab.count }}
-                                </span>
-                            </div>
-                        </div>
-                        {% endfor %}
-                    </div>
-                    <div class="grow bg-white p-8 border-neutral-300 border-r border-b rtl:border-l rtl:border-r-0 dark:bg-gray-900 dark:border-slate-600">
-                        <div class="bg-neutral-100 p-4 border-neutral-200 box-shadow-inset border-x border-b first:rounded-t-lg first:border-t last:rounded-b-lg dark:bg-slate-800 dark:border-slate-700 dark:shadow-none">
-                            <div class="flex items-center space-x-4 rtl:space-x-reverse">
-                                <div class="font-bold text-neutral-300 dark:text-gray-400" style="text-shadow: 1px 1px 0px #fff">
-                                    Summary
-                                </div>
-                            </div>
-                        </div>
-                        <div class="p-8 pt-4 shadow-inner bg-neutral-100 border border-neutral-200 dark:shadow-none dark:border-slate-700 dark:bg-slate-800 grid grid-cols-1 lg:grid-cols-2 gap-8">
-                            {% for statement in demoStatements %}
-                            <div class="flex flex-col space-y-4">
-                                <div class="text-center text-neutral-300 font-semibold" style="text-shadow: 1px 1px 0px #fff">
-                                    {{ statement.title }}
-                                </div>
-                                {% for group in statement.groups %}
-                                <div class="border border-neutral-300 bg-white drop-shadow rounded-lg">
-                                    <div class="flex justify-between p-4 bg-[ivory] border-b font-semibold text-base rounded-t-lg last:rounded-b-lg">
-                                        <div>{{ group.title }}</div>
-                                        <div class="text-right">{{ group.rows | sumBy("value") | num }}</div>
-                                    </div>
-                                    <div class="p-4">
-                                        {% for row in group.rows %}
-                                        <div class="flex justify-between text-xs py-1">
-                                            <div>{{ row.label }}</div>
-                                            <div class="text-right text-[#428bca]">{{ row.value | num }}</div>
-                                        </div>
-                                        {% endfor %}
-                                    </div>
-                                </div>
-                                {% endfor %}
-                            </div>
-                            {% endfor %}
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Features -->
-        <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-4xl">
-            <div class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-10 lg:max-w-none lg:grid-cols-2 lg:gap-y-16">
-                {% for feature in features %}
-                <div class="relative pl-16">
-                    <div class="text-base font-semibold leading-7 text-gray-900">
-                        <div class="absolute left-0 top-0 flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-600">
-                            <i class="fal {{ feature.icon }} fa-fw text-white"></i>
-                        </div>
-                        {{ feature.title }}
-                    </div>
-                    <div class="mt-2 text-base leading-7 text-gray-600">
-                        {{ feature.description }}
-                    </div>
-                </div>
-                {% endfor %}
-            </div>
-        </div>
-
-        <hr class="mt-8">
-
-        <div class="mx-auto max-w-4xl text-center">
-            {{ actionButtons("homepage_bottom") }}
-        </div>
-    </div>
 </div>
+</div>
+<div class="io-hero-laptop" aria-hidden="true">
+<div class="io-lt">
+<div class="io-lt-screen"><div class="io-lt-bar"><div class="win-dots"><span></span><span></span><span></span></div><span>Manager · Demo Company</span></div>
+<div class="io-lt-app"><div class="io-lt-tabs"><span class="">Summary</span><span class="on">Bank and Cash Accounts</span><span class="">Receipts</span><span class="">Payments</span><span class="">Customers</span><span class="">Sales Invoices</span><span class="">Suppliers</span><span class="">Purchase Invoices</span><span class="">Inventory Items</span><span class="">Payslips</span><span class="">Reports</span></div>
+<div class="io-lt-main"><div class="io-lt-title">Bank and Cash Accounts</div><div class="io-lt-head"><span>Name</span><span>Balance</span></div><div class="io-lt-row"><span>Business account</span><b>48,210.00</b></div><div class="io-lt-row"><span>Savings account</span><b>12,500.00</b></div><div class="io-lt-row"><span>Cash on hand</span><b>640.00</b></div><div class="io-lt-row io-lt-tot"><span>Total</span><b>61,350.00</b></div></div></div></div>
+<div class="io-lt-base"></div>
+</div>
+<div class="io-lt-card io-lt-file"><span class="v7-file io-file-sm"><i></i></span><span><strong>Demo Company.manager</strong><small>Saved on this computer</small></span></div>
+<div class="io-lt-card io-lt-off"><span class="io-fl-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><strong>Every feature included</strong><small>Invoices to payslips, all included</small></span></div>
+</div>
+
+<div class="v7-stage io-stage io-anim" data-paused="false">
+<button type="button" class="v7-pause io-pause" aria-pressed="false">Pause animation</button>
+<div class="lx-win io-lx" role="img" aria-label="Manager.io desktop. A new sales invoice for a demo company is filled in line by line and saved to the business file on this computer.">
+<div class="win-bar" aria-hidden="true"><div class="win-dots"><span></span><span></span><span></span></div><div class="io-win-title">Manager · Demo Company</div></div>
+<div class="lx-app" aria-hidden="true">
+<div class="app-tabs">
+<div class="app-tab">Summary</div>
+<div class="app-tab">Bank and Cash Accounts <span class="app-count">3</span></div>
+<div class="app-tab">Receipts <span class="app-count">458</span></div>
+<div class="app-tab">Payments <span class="app-count">954</span></div>
+<div class="app-tab">Customers <span class="app-count">188</span></div>
+<div class="app-tab on">Sales Invoices <span class="app-count">506</span></div>
+<div class="app-tab">Suppliers <span class="app-count">18</span></div>
+<div class="app-tab">Purchase Invoices <span class="app-count">256</span></div>
+<div class="app-tab">Inventory Items <span class="app-count">25</span></div>
+<div class="app-tab">Payslips <span class="app-count">89</span></div>
+<div class="app-tab">Reports</div>
+</div>
+<div class="app-main">
+<div class="lx-toolbar"><div class="app-title" style="margin: 0">New Sales Invoice</div><span class="lx-newbtn io-create">Create</span></div>
+<div class="io-form">
+<div class="io-fld"><span class="io-lab">Issue date</span><span class="io-inp">30/11/2026</span></div>
+<div class="io-fld"><span class="io-lab">Reference</span><span class="io-inp">507</span></div>
+<div class="io-fld io-fld-w"><span class="io-lab">Customer</span><span class="io-inp"><span class="io-type">Customer F</span><i class="io-caret"></i></span><div class="io-dd"><span class="on">Customer F</span><span>Customer E</span><span>Customer D</span></div></div>
+</div>
+<div class="io-lines-lab">Lines</div>
+<table class="app-table io-lines">
+<thead><tr><th>Item</th><th class="lx-hide-s">Description</th><th class="r">Qty</th><th class="r">Unit price</th><th class="r">Amount</th></tr></thead>
+<tbody>
+<tr class="io-l io-l1"><td>Consulting</td><td class="lx-hide-s">Bookkeeping review, November</td><td class="r">1</td><td class="r">900.00</td><td class="r">900.00</td></tr>
+<tr class="io-l io-l2"><td>Training</td><td class="lx-hide-s">Staff training, half day</td><td class="r">2</td><td class="r">300.00</td><td class="r">600.00</td></tr>
+<tr class="io-l-add"><td colspan="5">+ Add line</td></tr>
+</tbody>
+</table>
+<div class="io-total"><span>Total</span><b class="io-t3"><i class="t0">0.00</i><i class="t1">900.00</i><i class="t2">1,500.00</i></b></div>
+</div>
+</div>
+</div>
+<div class="v7-float io-fl-off" aria-hidden="true"><h4>YOUR BOOKS</h4>
+<div class="io-fl-row"><span class="v7-file io-file-sm"><i></i></span><span><strong>Demo Company.manager</strong><small>Saved on this computer</small></span><span class="io-saved">Saved</span></div>
+</div>
+<div class="v7-float io-fl-os" aria-hidden="true"><h4>SAME FILE ON</h4><div class="io-os3"><span>Windows</span><span>Mac</span><span>Linux</span></div></div>
+<div class="v7-float io-fl-free" aria-hidden="true"><span class="big">59 USD</span><span class="sub">Cloud, a month for<br>every user and business</span></div>
+<div class="v7-float io-fl-new" aria-hidden="true"><span class="io-fl-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5M9 13h6M9 17h4"></path></svg></span><span><strong>Sales Invoice 507</strong><small>Customer F · 1,500.00</small></span><span class="v7-tag ok">Added</span></div>
+</div>
+</div>
+</section>
+
+<!-- Features -->
+<section id="features" class="v7-sec" aria-labelledby="features-title" data-track-location="homepage_features">
+<div class="wrap">
+<div class="v7-head">
+<div><span class="v7-eyebrow">Full-featured accounting</span>
+<h2 id="features-title">Everything you need, <em>in one program.</em></h2></div>
+<p>Every feature and unlimited data, on your computer or in Manager Cloud.</p>
+</div>
+<div class="v7-bento">
+<div class="v7-card w7">
+<div class="v7-well b io-anim io-mods2" data-paused="false" aria-hidden="true"><div class="io-tiles"><span class="io-tile" style="--i:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="18" height="10" rx="1"></rect><path d="M2 10l10-6 10 6M7 14v3M12 14v3M17 14v3"></path></svg><em>Bank and cash</em></span><span class="io-tile" style="--i:1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"></path></svg><em>Receipts and payments</em></span><span class="io-tile" style="--i:2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg><em>Customers</em></span><span class="io-tile" style="--i:3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5M9 13h6M9 17h4"></path></svg><em>Sales invoices</em></span><span class="io-tile" style="--i:4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="2"></circle><circle cx="17" cy="18" r="2"></circle></svg><em>Suppliers</em></span><span class="io-tile" style="--i:5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg><em>Purchase invoices</em></span><span class="io-tile" style="--i:6"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5z"></path><path d="M3 8v8l9 5 9-5V8M12 13v8"></path></svg><em>Inventory</em></span><span class="io-tile" style="--i:7"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"></path></svg><em>Payslips</em></span><span class="io-tile" style="--i:8"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg><em>Fixed assets</em></span><span class="io-tile" style="--i:9"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg><em>Reports</em></span></div><span class="io-all"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>All included</span></div>
+<div class="v7-card-tx"><h3>One program for the whole business</h3><p>Bank and cash, invoicing, inventory, payslips, fixed assets and reports. The same screens you see in the demo company, with nothing locked behind a paid plan.</p></div>
+</div>
+<div class="v7-card w5">
+<div class="v7-well g io-anim io-off2" data-paused="false" aria-hidden="true"><div class="io-off-ic"><span class="io-ring"></span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l20 20"></path><path d="M8.5 16.5a5 5 0 0 1 7 0"></path><path d="M5 12.9a10 10 0 0 1 5.2-2.8"></path><path d="M19 12.9a10 10 0 0 0-2.3-1.6"></path><path d="M2 8.8a15 15 0 0 1 4.2-2.6"></path><path d="M22 8.8A15 15 0 0 0 10.7 5"></path><circle cx="12" cy="20" r="0.6"></circle></svg></div><div class="v7-ui io-off-list"><div class="v7-ui-row"><strong>No internet connection</strong><span class="v7-tag no">Offline</span></div><div class="v7-ui-row io-in" style="--d:0"><span>Sales Invoice 507</span><span class="v7-tag ok">Saved</span></div><div class="v7-ui-row io-in" style="--d:1"><span>Receipt 459</span><span class="v7-tag ok">Saved</span></div><div class="v7-ui-row io-in" style="--d:2"><span>Bank reconciliation</span><span class="v7-tag ok">Saved</span></div></div></div>
+<div class="v7-card-tx"><h3>Works offline</h3><p>Everything runs on your desktop or laptop, so an internet outage never locks you out of your books.</p></div>
+</div>
+<div class="v7-card w5">
+<div class="v7-well a io-anim io-xos" data-paused="false" aria-hidden="true"><div class="io-track"><span class="io-osb" style="--k:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12.5 4.2L21 3v8.5h-8.5zM3 13h7.5v7l-7.5-1zM12.5 13H21v8l-8.5-1.2z"></path></svg><em>Windows</em></span><span class="io-osb" style="--k:1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg><em>Mac</em></span><span class="io-osb" style="--k:2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-6-6-6M12 19h8"></path></svg><em>Linux</em></span><span class="io-token"><span class="v7-file io-file-sm"><i></i></span></span></div><span class="io-xos-cap">Demo Company.manager</span></div>
+<div class="v7-card-tx"><h3>Same file on every system</h3><p>The data format is the same on Windows, Mac and Linux, so you can send a backup to an accountant on another system.</p><a class="io-card-link" href="/download/">Download for your system<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+<div class="v7-card w7">
+<div class="v7-well v io-anim io-help2" data-paused="false" aria-hidden="true"><div class="io-mini"><div class="io-mini-bar"><strong>Sales Invoices</strong><span class="io-q">?</span></div><div class="io-mini-body"><span class="io-sk w60"></span><span class="io-sk w80"></span><span class="io-sk w70"></span><span class="io-sk w50"></span><span class="io-sk w75"></span></div><div class="io-guide"><span class="io-guide-eb">Guide</span><strong>Sales Invoices</strong><span class="io-sk w90"></span><span class="io-sk w80"></span><span class="io-sk w60"></span><span class="u7-guide">Read on manager.io<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></div><svg class="io-cursor" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.5L10 19z" fill="#111827" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"></path></svg></div></div>
+<div class="v7-card-tx"><h3>Help on every screen</h3><p>The question mark on each screen opens the matching guide on manager.io. Stuck? Ask other users on the <a class="mc-link" href="https://forum.manager.io">forum</a>.</p></div>
+</div>
+</div>
+<div class="io-bento-foot"><button type="button" class="v7-pause io-pause-inline" aria-pressed="false">Pause animation</button></div>
+</div>
+</section>
+
+<!-- Compare -->
+<section id="compare" class="v7-sec" aria-labelledby="compare-title" data-track-location="homepage_compare">
+<div class="wrap">
+<div class="v7-head">
+<div><span class="v7-eyebrow">Compare</span>
+<h2 id="compare-title">One price, <em>everything included.</em></h2></div>
+<p>How Manager compares with the usual subscription accounting software.</p>
+</div>
+<div class="io-cmp2"><div class="io-cmp2-card d"><span class="v7-tag io-tag-soft">For individuals</span><h3>Desktop edition</h3><p>Installed on your computer</p><ul><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>Price</small>Free</span></li><li class="n"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"></path></svg></span><span><small>People</small>1 user</span></li><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>Features</small>All included</span></li><li class="n"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"></path></svg></span><span><small>Runs on</small>Windows, Mac, Linux</span></li></ul><a class="mc-btn mc-btn-secondary" href="/download/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Free download</a></div><div class="io-cmp2-card c"><span class="v7-tag bl">For teams</span><h3>Manager Cloud</h3><p>For your whole team</p><ul><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>Price</small>59 USD a month, flat</span></li><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>People</small>Unlimited users</span></li><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>Features</small>All included</span></li><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>Runs on</small>Any device</span></li></ul><a class="mc-btn mc-btn-primary" href="https://my.manager.cloud/free-trial?from=io-compare">Start free trial<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div><div class="io-cmp2-card o"><h3>Other subscription software</h3><p>Typical plans</p><ul><li class="n"><span class="io-x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></span><span><small>Price</small>Rises with each plan</span></li><li class="n"><span class="io-x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></span><span><small>People</small>Capped, or extra per user</span></li><li class="n"><span class="io-x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></span><span><small>Features</small>Some on higher plans only</span></li><li class="y"><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><small>Runs on</small>Any device</span></li></ul></div></div>
+</div>
+</section>
+
+<!-- Cloud Edition -->
+<section id="cloud" class="v7-sec" aria-labelledby="cloud-title" data-track-location="homepage_cloud">
+<div class="wrap">
+<div class="v7-dark io-cloud">
+<div class="v7-head io-cloud-head">
+<div><span class="v7-eyebrow">Desktop or Cloud</span>
+<h2 id="cloud-title">Working as a team? <em>Take your books to Cloud.</em></h2></div>
+<p>The desktop edition is for one person. For more people, or to reach your books from anywhere, there's Manager Cloud.</p>
+</div>
+<div class="io-pair">
+<div class="io-plan">
+<span class="v7-tag no">Desktop edition</span>
+<p class="io-plan-price"><b>Free</b></p>
+<ul class="v7-incl"><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>One user</li><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Works offline</li><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Windows, Mac and Linux</li></ul>
+<a class="mc-btn mc-btn-secondary mc-btn-lg" href="/download/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Free download</a>
+</div>
+<div class="io-plan io-plan-cloud">
+<span class="v7-tag bl">Cloud Edition</span>
+<p class="io-plan-price"><b>59 USD</b> a month</p>
+<ul class="v7-incl"><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Unlimited users</li><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Unlimited businesses</li><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>In the browser, always the latest version</li><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Works on phones and tablets</li><li><span class="io-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>14 days free, no credit card</li></ul>
+<a class="mc-btn mc-btn-primary mc-btn-lg" href="https://my.manager.cloud/free-trial?from=io-home">Start free trial<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div class="io-move">
+<div class="v7-file"><i></i><span>Your business.manager<small>Backup from desktop</small></span></div>
+<p><strong>Already using desktop?</strong> Bring each business over with its backup file, attachments and history included.</p>
+<a class="mc-btn mc-btn-secondary io-move-btn" href="{{ site.cloud }}/desktop/?from=io-home-move">See how moving works<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="v7-sec" aria-labelledby="faq-title" data-track-location="homepage_faq">
+<div class="wrap faq-wrap">
+<div class="v7-faq-aside"><span class="v7-eyebrow">FAQ</span><h2 id="faq-title">Questions about <em>Manager.io</em></h2>
+<div class="v7-help">
+<p class="v7-help-h">Still deciding? Ask a person or read the guides.</p>
+<a class="v7-help-row" href="/guides/"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 21V5"></path></svg></span><span><strong>Guides</strong>Step by step, for every screen</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="v7-help-row" href="https://forum.manager.io"><span class="ic g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg></span><span><strong>Forum</strong>Ask other Manager users</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="v7-help-row" href="/advisors/"><span class="ic a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg></span><span><strong>Advisors</strong>An accountant or bookkeeper to help</span><svg class="go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div></div>
+<div class="faq-list">
+<details class="mc-faq" open><summary>Can more than one person work in my books?</summary><div class="mc-faq-body">Not on desktop. Manager Cloud gives everyone their own login, with restricted users per business. Try it free for 14 days with no credit card. <a class="mc-link" href="https://my.manager.cloud/free-trial?from=io-faq">Start free trial</a></div></details>
+<details class="mc-faq"><summary>Can I use Manager on my phone?</summary><div class="mc-faq-body">Yes, with Manager Cloud. It runs in the browser on phones and tablets, so there's nothing to install. The desktop edition is for Windows, Mac and Linux computers. <a class="mc-link" href="https://my.manager.cloud/free-trial?from=io-faq-mobile">Start free trial</a></div></details>
+<details class="mc-faq"><summary>How do I learn to use it?</summary><div class="mc-faq-body">Click the question mark on any screen to open its guide on manager.io. All guides are in the <a class="mc-link" href="/guides/">Guides</a> section.</div></details>
+<details class="mc-faq"><summary>I'm on a Mac. Can I send my file to an accountant on Windows?</summary><div class="mc-faq-body">Yes. The data format is the same on every system, so a backup made on one opens on another.</div></details>
+<details class="mc-faq"><summary>What happens to my data when I upgrade?</summary><div class="mc-faq-body">Your data comes along automatically when you install a new version. Making regular backups is still a good idea.</div></details>
+<details class="mc-faq"><summary>Is it really free?</summary><div class="mc-faq-body">Yes. The desktop edition is free with no time limits, no usage limits and no ads.</div></details>
+<details class="mc-faq"><summary>If the software is free, how do you make money?</summary><div class="mc-faq-body">The desktop edition is for one user. If you need several users or remote access, there's the <a class="mc-link" href="{{ site.cloud }}/?from=io-faq">Cloud Edition</a>, which is a paid service: 59 USD a month with unlimited users and businesses.</div></details>
+</div>
+</div>
+</section>
+
+<!-- Final call to action -->
+<section aria-labelledby="cta-title" data-track-location="homepage_bottom">
+<div class="wrap">
+<div class="v7-final">
+<div class="mark mgr-mark" aria-hidden="true"><svg class="mgr-logo-svg" width="64" height="64" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="mgrRed12" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#FF7F7F"/><stop offset="100%" style="stop-color:#8B0000"/></linearGradient></defs><rect x="0" y="0" width="200" height="200" fill="url(#mgrRed12)" rx="40" ry="40"/><text x="100" y="50%" dy="0.35em" font-family="Arial" font-size="150" fill="white" text-anchor="middle">M</text></svg></div>
+<h2 id="cta-title" class="io-cta-h">Your whole team,<br><em>one set of books.</em></h2>
+<p>Manager Cloud gives everyone in your business the same books in their browser. Already on desktop? Bring your books with you.</p>
+<div class="v7-ctas"><a class="mc-btn mc-btn-primary mc-btn-lg" href="https://my.manager.cloud/free-trial?from=io-footer-cta">Start Cloud free trial<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="mc-btn mc-btn-secondary mc-btn-lg" href="{{ site.cloud }}/?from=io-footer-cta">See Manager Cloud<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<script src="/js/home.js" defer></script>
