@@ -7,6 +7,7 @@
       noindex      keeps the page out of search engines and out of sitemap.xml
       lang         language of the page content (default "en")
       hreflang     true on pages that are translations of each other (/download/ and the translated language pages)
+      stylesheet   an extra stylesheet for this page only (the home page uses /home.css)
 #}
 {%- set pageTitle = metaTitle or ((title + " | " + site.name) if title else site.name) %}
 {%- set pageUrl = site.url + page.url %}
@@ -42,6 +43,9 @@
     {%- endif %}
     <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
     <link rel="stylesheet" href="/style.css">
+    {%- if stylesheet %}
+    <link rel="stylesheet" href="{{ stylesheet }}">
+    {%- endif %}
     <script src="https://kit.fontawesome.com/0b64f5ae8f.js" crossorigin="anonymous"></script>
     {%- include "analytics.njk" %}
     {%- if redirect %}

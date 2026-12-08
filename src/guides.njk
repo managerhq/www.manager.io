@@ -9,6 +9,14 @@ permalink: "{{ guide.url }}"
 eleventyComputed:
   title: "{{ guide.title | safe }}"
   description: "{{ guide.description | safe }}"
+# Manager Cloud callout after the first paragraph of these guides (src/_includes/guide-callout.njk), keyed by slug.
+guideCallouts:
+  backup:
+    title: Your backup file can also move you to the cloud
+    text: Import it into Manager Cloud and your whole team works in the same books, in the browser. Try it free for 14 days.
+    link: Move your books online
+    path: /desktop/
+    from: io-guide-backup
 ---
 {# One page per file in content/guides. The menu on the left is src/_data/guideSidebar.json. #}
 {% macro sidebar() %}
@@ -74,7 +82,15 @@ eleventyComputed:
         <div class="flex flex-col gap-6">
             {% include "banner.njk" %}
             <div id="guide-content" class="prose prose-slate max-w-none prose-h1:font-display prose-h1:text-3xl prose-h1:tracking-tight prose-h1:text-slate-900 prose-headings:scroll-mt-28 prose-headings:font-display prose-headings:font-normal lg:prose-headings:scroll-mt-[8.5rem] prose-a:no-underline prose-a:text-sky-600 hover:prose-a:text-sky-700 hover:prose-a:underline hover:prose-a:underline-offset-4 prose-pre:bg-white prose-pre:border-2 prose-pre:border-stone-200 prose-pre:border-dashed prose-code:text-black prose-code:before:content-none prose-code:after:content-none prose-code:whitespace-nowrap dark:prose-invert dark:text-slate-400 dark:prose-lead:text-slate-400 dark:prose-pre:bg-slate-800/60 dark:prose-pre:shadow-none dark:prose-pre:ring-1 dark:prose-pre:ring-slate-300/10 dark:prose-hr:border-slate-800 dark:[--tw-prose-background:theme(colors.slate.900)]">
+                {%- set callout = guideCallouts[guide.slug] %}
+                {%- if callout %}
+                {%- set cut = guide.html.indexOf("</p>") + 4 %}
+                {{ guide.html.slice(0, cut) | safe }}
+                {% include "guide-callout.njk" %}
+                {{ guide.html.slice(cut) | safe }}
+                {%- else %}
                 {{ guide.html | safe }}
+                {%- endif %}
             </div>
         </div>
     </div>
