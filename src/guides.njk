@@ -10,6 +10,7 @@ eleventyComputed:
   title: "{{ guide.title | safe }}"
   description: "{{ guide.description | safe }}"
 # Manager Cloud callout after the first paragraph of these guides (src/_includes/guide-callout.njk), keyed by slug.
+# location is the link_location sent with cloud_link_click; without it, guide_callout.
 guideCallouts:
   backup:
     title: Your backup file can also move you to the cloud
@@ -17,6 +18,69 @@ guideCallouts:
     link: Move your books online
     path: /desktop/
     from: io-guide-backup
+  import-business:
+    title: You can import the same file into Manager Cloud
+    text: Manager Cloud hosts the same Manager online, so your whole team can work in the same books from a browser. Try it free for 14 days.
+    link: See how moving works
+    path: /desktop/
+    from: io-guide-import-business
+    location: guide_import_business
+  businesses:
+    title: Keep all your businesses online
+    text: Manager Cloud hosts the same Manager online, with unlimited businesses and users for 59 USD a month. Try it free for 14 days.
+    link: See how to move them
+    path: /desktop/
+    from: io-guide-businesses
+    location: guide_businesses
+  change-folder:
+    title: Want to open your books on more than one computer?
+    text: Manager Cloud hosts the same Manager online, so there is no data folder to look after. You sign in from any browser. Try it free for 14 days.
+    link: See how moving works
+    path: /desktop/
+    from: io-guide-change-folder
+    location: guide_change_folder
+  users:
+    title: Give your whole team access online
+    text: Manager Cloud hosts the same Manager online, with a login for each person and unlimited users for 59 USD a month. Try it free for 14 days.
+    link: See Manager Cloud
+    path: /
+    from: io-guide-users
+    location: guide_users
+  user-form:
+    title: Add as many users as you need
+    text: Manager Cloud hosts the same Manager online. The price stays at 59 USD a month, however many people you add. Try it free for 14 days.
+    link: See Manager Cloud
+    path: /
+    from: io-guide-user-form
+    location: guide_user_form
+  user-permissions:
+    title: Let your accountant and bookkeeper sign in online
+    text: Manager Cloud hosts the same Manager online, and each person sees only what you allow. Try it free for 14 days.
+    link: See Manager Cloud
+    path: /
+    from: io-guide-user-permissions
+    location: guide_user_permissions
+  login-password:
+    title: Sign in to your books from any browser
+    text: Manager Cloud hosts the same Manager online, with nothing to install and a login for each person. Try it free for 14 days.
+    link: See Manager Cloud
+    path: /
+    from: io-guide-login-password
+    location: guide_login_password
+  tabs-form:
+    title: Use the same tabs online
+    text: Manager Cloud hosts the same Manager online, so your whole team can work in the tabs you turn on, from any browser. Try it free for 14 days.
+    link: See Manager Cloud
+    path: /
+    from: io-guide-tabs-form
+    location: guide_tabs_form
+  bank-and-cash-accounts:
+    title: Share the bank work with your team
+    text: Manager Cloud hosts the same Manager online, so your bookkeeper can import and reconcile bank statements from any browser. Try it free for 14 days.
+    link: See Manager Cloud
+    path: /
+    from: io-guide-bank-and-cash-accounts
+    location: guide_bank_and_cash_accounts
 ---
 {# One page per file in content/guides. The menu on the left is src/_data/guideSidebar.json. #}
 {% macro sidebar() %}
