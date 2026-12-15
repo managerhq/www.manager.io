@@ -1,0 +1,15 @@
+---
+layout: layout.njk
+breadcrumb: false
+pagination:
+  data: redirects
+  size: 1
+  alias: entry
+permalink: "{{ entry.from }}"
+eleventyComputed:
+  redirect: "{{ entry.to }}"
+---
+{# One page per entry in _data/redirects.json. Each only forwards an old address to the page that replaced it. #}
+<div class="px-6 py-24 text-center">
+    <a href="{{ redirect }}" class="text-indigo-600 hover:underline">{{ redirect }}</a>
+</div>

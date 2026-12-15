@@ -1,0 +1,12 @@
+[
+  { "from": "/cloud-edition/customer-portal/", "to": "https://my.manager.cloud/portal" },
+  { "from": "/cloud/", "to": "https://www.manager.cloud/" },
+  { "from": "/pricing/", "to": "https://www.manager.cloud/#pricing" },
+  { "from": "/ar/cloud-edition/", "to": "https://www.manager.cloud/" },
+  { "from": "/desktop/", "to": "/download/" },
+  { "from": "/desktop/download/", "to": "/download/" },
+  { "from": "/guides/download/", "to": "/download/" },
+  { "from": "/guides/custom-themes/", "to": "/guides/themes/" },
+  { "from": "/guides/custom-theme-form/", "to": "/guides/theme-form/" },
+  { "from": "/free-accounting-software/", "to": "/" }
+]
