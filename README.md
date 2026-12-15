@@ -25,6 +25,7 @@ Pushing to `main` builds and deploys the site (`.github/workflows/pages.yml`).
 | `src/_data/languages.json` | Languages; each gets a download page such as `/ar/` |
 | `src/_data/translations.json` | Text of the language pages |
 | `src/_data/guideSidebar.json` | Menu on the guide pages |
+| `src/_data/redirects.json` | Old addresses and where they forward to. Old addresses that follow a pattern are handled in `src/404.njk` |
 | `content/guides/*.json` | Guide content; each file becomes `/guides/{name}/` |
 | `content/openapi/*.json` | OpenAPI specs; each is published at `/openapi/{name}.json` and gets a viewer page at `/extend/openapi/{name}/` |
 | `public/` | Files copied to the site as they are |
