@@ -736,3 +736,8 @@
 .io-site .v7-h1, .io-site .v7-head h2, .io-site .v7-dark h2, .io-site .faq-wrap h2, .io-site .v7-final h2, .io-site .io-plan-price b, .io-site .io-q { font-weight: 700; }
 .io-site .v7-h1, .io-site .v7-head h2, .io-site .v7-dark h2, .io-site .faq-wrap h2, .io-site .v7-final h2, .io-site .io-plan-price b { letter-spacing: -0.025em; }
 .io-site .mgr-logo-svg text { font-weight: 400; }
+
+/* Line under the top buttons, and the country message below the top section (the laptop would cover it above). */
+.io-cta-note { margin: 16px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-3); max-width: 56ch; }
+.io-hero9 .io-banner { margin-top: 32px; }
+@container pg (max-width: 640px) { .io-hero9 .io-banner { order: 2; margin-top: 20px; } }
