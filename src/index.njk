@@ -12,14 +12,13 @@ stylesheet: /home.css
 <!-- Hero -->
 <section class="v7-hero io-hero9" aria-labelledby="hero-title" data-track-location="homepage_top">
 <div class="wrap">
-{# Country-specific message, if there is one for the visitor (src/_data/banners.json). #}
-<div class="io-banner">{% include "banner.njk" %}</div>
 <div class="v7-hero-top">
 <div class="io-hero-l">
 <span class="v7-badge"><b>Desktop + Cloud</b>Your computer or browser</span>
 <h1 id="hero-title" class="v7-h1">Accounting software, <em>full-featured.</em></h1>
 <p class="v7-lead">Invoices, bank and cash accounts, inventory, payslips and reports with every feature included. <strong>Start on your computer, then bring your team in with Manager Cloud.</strong></p>
-<div class="v7-ctas"><a class="mc-btn mc-btn-primary mc-btn-lg" href="/download/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Free download</a><a class="mc-btn mc-btn-secondary mc-btn-lg" href="#cloud">Need it for a team?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<div class="v7-ctas"><a class="mc-btn mc-btn-primary mc-btn-lg" href="/download/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Free download</a><a class="mc-btn mc-btn-secondary mc-btn-lg" href="https://my.manager.cloud/free-trial?from=io-hero" data-track-location="homepage_top_trial">Try Cloud free for 14 days<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+<p class="io-cta-note">Manager Cloud is the same Manager, hosted online for your whole team. <a class="mc-link" href="{{ site.cloud }}/?from=io-hero" data-track-location="homepage_top_cloud">See how Cloud works</a></p>
 <div class="v7-trust">
 <div class="v7-trust-item"><span class="v7-os" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1 0 8.5z"></path></svg></span><span><strong>Grows into Cloud</strong>Bring your books to your team</span></div>
 <div class="v7-trust-item"><span class="v7-os io-star1" role="img" aria-label="Rated 4.8 out of 5"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ioStar48" x1="0" x2="1" y1="0" y2="0"><stop offset="0.84" stop-color="#FACC15"></stop><stop offset="0.84" stop-color="#D1D5DB"></stop></linearGradient></defs><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="url(#ioStar48)"></path></svg></span><span><strong>4.8 out of 5</strong><a href="https://www.capterra.com/p/122579/Manager/">on Capterra</a></span></div>
@@ -37,6 +36,8 @@ stylesheet: /home.css
 <div class="io-lt-card io-lt-file"><span class="v7-file io-file-sm"><i></i></span><span><strong>Demo Company.manager</strong><small>Saved on this computer</small></span></div>
 <div class="io-lt-card io-lt-off"><span class="io-fl-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span><span><strong>Every feature included</strong><small>Invoices to payslips, all included</small></span></div>
 </div>
+{# Country-specific message, if there is one for the visitor (src/_data/banners.json). #}
+<div class="io-banner">{% include "banner.njk" %}</div>
 
 <div class="v7-stage io-stage io-anim" data-paused="false">
 <button type="button" class="v7-pause io-pause" aria-pressed="false">Pause animation</button>
