@@ -22,14 +22,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
 
   eleventyConfig.addPassthroughCopy({ public: "/", "content/openapi": "openapi" });
-  eleventyConfig.addWatchTarget("./content/guides/");
   eleventyConfig.addWatchTarget("./src/css/");
   eleventyConfig.addWatchTarget("./tailwind.config.js");
 
   eleventyConfig.addFilter("num", (value) => Number(value).toLocaleString("en-US"));
   eleventyConfig.addFilter("sumBy", (items, key) => items.reduce((total, item) => total + item[key], 0));
 
-  // "/guides/sales-invoices/" -> Home > Guides > Sales Invoices
+  // "/extend/openapi/" -> Home > Extend > Openapi
   eleventyConfig.addFilter("breadcrumb", (url) => {
     const trail = [{ url: "/", label: "Home" }];
     let path = "/";

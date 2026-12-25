@@ -5,8 +5,7 @@
   { "from": "/ar/cloud-edition/", "to": "https://www.manager.cloud/" },
   { "from": "/desktop/", "to": "/download/" },
   { "from": "/desktop/download/", "to": "/download/" },
+  { "from": "/guides/", "to": "https://guides.manager.io/" },
   { "from": "/guides/download/", "to": "/download/" },
-  { "from": "/guides/custom-themes/", "to": "/guides/themes/" },
-  { "from": "/guides/custom-theme-form/", "to": "/guides/theme-form/" },
   { "from": "/free-accounting-software/", "to": "/" }
 ]

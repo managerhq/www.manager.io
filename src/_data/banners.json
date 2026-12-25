@@ -58,15 +58,5 @@
     "country": "au",
     "path": "/",
     "value": "Manager.io is tailored for Australian businesses, including essential features like **GST compliance**, **BAS Worksheet**, **TPAR Worksheet**, **PAYG Summary**, and **Single Touch Payroll (STP)**. Plus, we're the first in Australia to offer **[free bank feeds](https://www.aussiebankfeeds.com)** with secure connections to Australian and New Zealand banks — helping you save time and streamline your accounting processes."
-  },
-  {
-    "country": "au",
-    "path": "/guides/bank-and-cash-accounts",
-    "value": "We are using [Basiq](https://basiq.manager.io) to faciliate bank feeds for Australian and New Zealand banks."
-  },
-  {
-    "country": "au",
-    "path": "/guides/capital-accounts",
-    "value": "In Australia, Capital Accounts are used for **Trusts**, **Partnerships** and **Self-Managed Superannuation Funds** where each capital account represents **Beneficiary**, **Partner** or **Member**."
   }
 ]

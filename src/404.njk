@@ -14,6 +14,9 @@ breadcrumb: false
     // Old pages inside the customer portal go to the portal, which is now on my.manager.cloud
     if (/^\/cloud-edition\/customer-portal\/./.test(window.location.pathname)) window.location.replace('https://my.manager.cloud/portal');
 
+    // Old guide pages go to the guides, which are now on guides.manager.io under different addresses
+    if (/^\/guides\/./.test(window.location.pathname)) window.location.replace('https://guides.manager.io/');
+
     // Old API specification pages go to the same specification under /extend/openapi/
     const spec = window.location.pathname.match(/^\/api\/openapi-specs(?:\/([a-z0-9-]+))?\/?$/);
     if (spec) window.location.replace('/extend/openapi/' + (spec[1] ? spec[1] + '/' : ''));

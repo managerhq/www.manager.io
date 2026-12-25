@@ -16,7 +16,7 @@ Pushing to `main` builds and deploys the site (`.github/workflows/pages.yml`).
 
 | Path | What it holds |
 |---|---|
-| `src/*.njk` | One file per page, or per kind of page (`guides.njk`, `language.njk`) |
+| `src/*.njk` | One file per page, or per kind of page (`language.njk`, `redirects.njk`) |
 | `src/accountants.njk`, `advisors.njk`, `advisor-profile.njk` | Accountant and advisor directories. Their data comes from the ManagerCloud project at `site.cloud` (see below) |
 | `src/_includes/` | Layout, header, footer and other shared pieces |
 | `src/_data/releases.json` | Release notes shown on `/releases/` |
@@ -24,9 +24,7 @@ Pushing to `main` builds and deploys the site (`.github/workflows/pages.yml`).
 | `src/_data/countries.json` | Country landing pages (`/en-au/`, `/en-ae/`) listed in the footer; "Global" is the home page |
 | `src/_data/languages.json` | Languages; each gets a download page such as `/ar/` |
 | `src/_data/translations.json` | Text of the language pages |
-| `src/_data/guideSidebar.json` | Menu on the guide pages |
 | `src/_data/redirects.json` | Old addresses and where they forward to. Old addresses that follow a pattern are handled in `src/404.njk` |
-| `content/guides/*.json` | Guide content; each file becomes `/guides/{name}/` |
 | `content/openapi/*.json` | OpenAPI specs; each is published at `/openapi/{name}.json` and gets a viewer page at `/extend/openapi/{name}/` |
 | `public/` | Files copied to the site as they are |
 | `eleventy.config.js` | Build configuration and template filters |
@@ -49,4 +47,10 @@ The accountant and advisor directories are still here:
 
 `www.manager.cloud` redirects its old `/accountants`, `/advisors` and `/advisors/profile` here.
 
-Tailwind runs after each Eleventy build and reads the generated HTML, so any class used in a page or in guide content is picked up automatically.
+## Guides
+
+The guides have their own site, `guides.manager.io`, whose address is `guides` in `src/_data/site.json`.
+This site only links to it. The old `/guides/` and `/guides/{name}/` addresses forward to its home page
+(`src/_data/redirects.json` and `src/404.njk`), because the new guides are organised differently.
+
+Tailwind runs after each Eleventy build and reads the generated HTML, so any class used in a page is picked up automatically.
