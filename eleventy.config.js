@@ -6,16 +6,6 @@ import markdownIt from "markdown-it";
 const run = promisify(execFile);
 const markdown = markdownIt(); // raw HTML in banner markdown stays disabled (the default)
 
-// Versions are calendar based: "25.1.10.123" is YY.M.D.build.
-function versionDate(version) {
-  const match = String(version ?? "").match(/^v?(\d{1,2})\.(\d{1,2})\.(\d{1,2})\.\d+$/);
-  if (!match) return null;
-  const date = new Date(Date.UTC(2000 + Number(match[1]), Number(match[2]) - 1, Number(match[3])));
-  return Number.isNaN(date.getTime()) ? null : date;
-}
-
-const formatDate = (date, options) => date.toLocaleDateString("en-US", { ...options, timeZone: "UTC" });
-
 export default function (eleventyConfig) {
   // Rewrites root-relative URLs when the site is built with --pathprefix
   // (needed only while it is served from username.github.io/repository/).
@@ -47,25 +37,6 @@ export default function (eleventyConfig) {
     if (matches.length === 0) return "";
     const byCountry = Object.fromEntries(matches.map((b) => [b.country.toLowerCase(), markdown.render(b.value)]));
     return JSON.stringify(byCountry).replace(/</g, "\\u003c");
-  });
-
-  // Releases grouped by month, newest first.
-  eleventyConfig.addFilter("releaseMonths", (releases) => {
-    const months = new Map();
-    for (const release of releases) {
-      const date = versionDate(release.version);
-      const key = date ? date.toISOString().slice(0, 7) : "";
-      if (!months.has(key)) months.set(key, { key, heading: date ? formatDate(date, { year: "numeric", month: "long" }) : "Other", items: [] });
-      months.get(key).items.push({
-        ...release,
-        time: date?.getTime() ?? 0,
-        day: date ? formatDate(date, { day: "2-digit", month: "short" }) : "—",
-        weekday: date ? formatDate(date, { weekday: "short" }) : "",
-      });
-    }
-    return [...months.values()]
-      .sort((a, b) => b.key.localeCompare(a.key))
-      .map((month) => ({ ...month, items: month.items.sort((a, b) => b.time - a.time) }));
   });
 
   // Tailwind scans the generated HTML, so it runs after every Eleventy build.

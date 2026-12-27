@@ -1,6 +1,5 @@
 {% set navigation = [
     { label: "Download", url: "/download/" },
-    { label: "Releases", url: "/releases/" },
     { label: "Accountants", url: "/accountants/" }
 ] %}
 <div id="header" data-track-location="header" class="sticky top-0 z-50 bg-white dark:bg-slate-900/95 dark:backdrop-blur dark:[@supports(backdrop-filter:blur(0))]:bg-slate-900/75 shadow-md dark:shadow-none">
@@ -31,6 +30,10 @@
                 {% for item in navigation %}
                 <a href="{{ item.url }}" class="px-3 py-2 text-sm font-semibold text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md">{{ item.label }}</a>
                 {% endfor %}
+                <a href="{{ site.releases }}" target="_blank" class="px-3 py-2 text-sm font-semibold text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md flex gap-2 items-center">
+                    Releases
+                    <i class="fas fa-external-link text-xs"></i>
+                </a>
                 <a href="{{ site.guides }}" target="_blank" class="px-3 py-2 text-sm font-semibold text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md flex gap-2 items-center">
                     Guides
                     <i class="fas fa-external-link text-xs"></i>
@@ -63,6 +66,10 @@
             {% for item in navigation %}
             <a href="{{ item.url }}" class="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md">{{ item.label }}</a>
             {% endfor %}
+            <a href="{{ site.releases }}" target="_blank" class="flex items-center px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md">
+                Releases
+                <i class="fas fa-external-link ml-2 text-xs"></i>
+            </a>
             <a href="{{ site.guides }}" target="_blank" class="flex items-center px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-100 rounded-md">
                 Guides
                 <i class="fas fa-external-link ml-2 text-xs"></i>

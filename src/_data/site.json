@@ -4,5 +4,6 @@
   "url": "https://www.manager.io",
   "image": "/apple-touch-icon.png",
   "cloud": "https://www.manager.cloud",
-  "guides": "https://guides.manager.io"
+  "guides": "https://guides.manager.io",
+  "releases": "https://releases.manager.io"
 }

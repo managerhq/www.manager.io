@@ -7,5 +7,6 @@
   { "from": "/desktop/download/", "to": "/download/" },
   { "from": "/guides/", "to": "https://guides.manager.io/" },
   { "from": "/guides/download/", "to": "/download/" },
+  { "from": "/releases/", "to": "https://releases.manager.io/" },
   { "from": "/free-accounting-software/", "to": "/" }
 ]

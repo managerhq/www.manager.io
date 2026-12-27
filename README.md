@@ -19,7 +19,6 @@ Pushing to `main` builds and deploys the site (`.github/workflows/pages.yml`).
 | `src/*.njk` | One file per page, or per kind of page (`language.njk`, `redirects.njk`) |
 | `src/accountants.njk`, `advisors.njk`, `advisor-profile.njk` | Accountant and advisor directories. Their data comes from the ManagerCloud project at `site.cloud` (see below) |
 | `src/_includes/` | Layout, header, footer and other shared pieces |
-| `src/_data/releases.json` | Release notes shown on `/releases/` |
 | `src/_data/banners.json` | Country-specific messages, keyed by country and page path |
 | `src/_data/countries.json` | Country landing pages (`/en-au/`, `/en-ae/`) listed in the footer; "Global" is the home page |
 | `src/_data/languages.json` | Languages; each gets a download page such as `/ar/` |
@@ -52,5 +51,10 @@ The accountant and advisor directories are still here:
 The guides have their own site, `guides.manager.io`, whose address is `guides` in `src/_data/site.json`.
 This site only links to it. The old `/guides/` and `/guides/{name}/` addresses forward to its home page
 (`src/_data/redirects.json` and `src/404.njk`), because the new guides are organised differently.
+
+## Releases
+
+The release notes have their own site, `releases.manager.io`, whose address is `releases` in `src/_data/site.json`.
+This site only links to it. The old `/releases/` address forwards there (`src/_data/redirects.json`).
 
 Tailwind runs after each Eleventy build and reads the generated HTML, so any class used in a page is picked up automatically.
